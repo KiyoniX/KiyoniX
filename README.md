@@ -25,13 +25,13 @@
 
 [![Java, HTML, CSS, Git, GitHub, VS Code, Linux, Godot](https://skillicons.dev/icons?i=java,html,css,git,github,vscode,linux,godot)](https://skillicons.dev)
 
-…and object-oriented programming.
+…and object-oriented programming, Gitea and SonarQube.
 
 ### Learning
 
 [![PHP, Symfony, Python, C, JavaScript, Node.js, Vue.js, MySQL, PowerShell, Debian, Ubuntu, Windows Server, Docker, GitLab CI/CD](https://skillicons.dev/icons?i=php,symfony,py,c,js,nodejs,vue,mysql,powershell,debian,ubuntu,windows,docker,gitlab&perline=7)](https://skillicons.dev)
 
-…and Luau, Gitea and SonarQube.
+…and Luau.
 
 ### Next up
 
