@@ -23,13 +23,13 @@
 
 ### Familiar with
 
-[![Java, HTML, CSS, Git, GitHub, VS Code, Linux, Godot](https://skillicons.dev/icons?i=java,html,css,git,github,vscode,linux,godot)](https://skillicons.dev)
+[![Java, HTML, CSS, Git, GitHub, VS Code, Linux, Godot, Ubuntu](https://skillicons.dev/icons?i=java,html,css,git,github,vscode,linux,godot,ubuntu)](https://skillicons.dev)
 
 …and object-oriented programming, Gitea and SonarQube.
 
 ### Learning
 
-[![PHP, Symfony, Python, C, JavaScript, Node.js, Vue.js, MySQL, PowerShell, Debian, Ubuntu, Windows Server, Docker, GitLab CI/CD](https://skillicons.dev/icons?i=php,symfony,py,c,js,nodejs,vue,mysql,powershell,debian,ubuntu,windows,docker,gitlab&perline=7)](https://skillicons.dev)
+[![PHP, Symfony, Python, C, JavaScript, Node.js, Vue.js, MySQL, PowerShell, Debian, Windows Server, Docker, GitLab CI/CD](https://skillicons.dev/icons?i=php,symfony,py,c,js,nodejs,vue,mysql,powershell,debian,windows,docker,gitlab&perline=7)](https://skillicons.dev)
 
 …and Luau.
 
