@@ -19,7 +19,7 @@
 
 <a href="https://claude.com/claude-code">
   <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" height="40" />
-</a> <small>(not hard)</small>
+</a> <p> </p><small>(not hard)</small>
 
 ### Familiar with
 
