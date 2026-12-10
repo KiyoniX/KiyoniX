@@ -16,11 +16,11 @@
 > If you think I could be a fit for your team, [get in touch](#connect-with-me).
 
 ### Experienced with
-
+<div>
 <a href="https://claude.com/claude-code">
   <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" height="40" />
-</a> <p> </p><small>(not hard)</small>
-
+</a> <small>(not hard)</small>
+</div>
 ### Familiar with
 
 [![Java, HTML, CSS, Git, GitHub, VS Code, Linux, Godot, Ubuntu, Debian](https://skillicons.dev/icons?i=java,html,css,git,github,vscode,linux,godot,ubuntu,debian&perline=7)](https://skillicons.dev)
