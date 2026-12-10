@@ -53,12 +53,8 @@
 
 ### Connect with me
 
-<a href="https://linktr.ee/kionx">
-  <img src="https://img.shields.io/badge/Linktree-4506a7?style=for-the-badge&logo=linktree&logoColor=white" alt="Linktree" />
-</a>
-<a href="https://discord.com/users/516302007020290048">
-  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-</a>
+<a href="https://linktr.ee/kionx"><img src="https://img.shields.io/badge/Linktree-4506a7?style=for-the-badge&logo=linktree&logoColor=white" alt="Linktree" /></a>
+<a href="https://discord.com/users/516302007020290048"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 
 <a href="https://discord.com/users/516302007020290048"><img src="https://lanyard.cnrad.dev/api/516302007020290048?bg=220c52&idleMessage=AFK%F0%9F%A4%93%E2%98%9D%EF%B8%8F" alt="Discord presence" /></a>
 
