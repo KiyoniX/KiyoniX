@@ -16,8 +16,8 @@
 > If you think I could be a fit for your team, [get in touch](#connect-with-me).
 
 ### Experienced with
-<div>
-<a href="https://claude.com"><img src="https://shields.io" alt="Claude Code" height="40" /></a> ⠀ <sub>(not hard)</sub>
+<div>  
+<a href="https://claude.com"><img src=https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" height="40" /></a> ⠀ <sub>(not hard)</sub>
 </div>
 
 
